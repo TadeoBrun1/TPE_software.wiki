@@ -12,7 +12,7 @@ El sistema Trotamundos es un panel de gestión de viajes en línea para permitir
 
 | Página | Qué contiene |
 |---|---|
-| [Diagrama de contexto](https://claude.ai/chat/Diagrama-de-contexto) | Límites del sistema y actores externos |
+| [Diagrama de contexto](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/00-requirements/context-diagram.md) | Límites del sistema y actores externos |
 | [Casos de uso](https://claude.ai/chat/Casos-de-uso) | Qué hace el sistema |
 | [Atributos de calidad](https://claude.ai/chat/Atributos-de-calidad) | Escenarios SEI de 6 partes |
 | [Árbol de utilidad](https://claude.ai/chat/Arbol-de-utilidad) | Escenarios priorizados (importancia, dificultad) |
