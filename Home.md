@@ -12,12 +12,12 @@ El sistema Trotamundos es un panel de gestión de viajes en línea para permitir
 
 | Página | Qué contiene |
 |---|---|
-| [[Diagrama de contexto](https://claude.ai/chat/Diagrama-de-contexto)](Diagrama-de-contexto) | Límites del sistema y actores externos |
-| [[Casos de uso](https://claude.ai/chat/Casos-de-uso)](Casos-de-uso) | Qué hace el sistema |
-| [[Atributos de calidad](https://claude.ai/chat/Atributos-de-calidad)](Atributos-de-calidad) | Escenarios SEI de 6 partes |
-| [[Árbol de utilidad](https://claude.ai/chat/Arbol-de-utilidad)](Arbol-de-utilidad) | Escenarios priorizados (importancia, dificultad) |
-| [[Restricciones y concerns](https://claude.ai/chat/Restricciones-y-concerns)](Restricciones-y-concerns) | Lo no negociable y las preocupaciones de diseño |
-| [[Drivers arquitectónicos](https://claude.ai/chat/Drivers-arquitectonicos)](Drivers-arquitectonicos) | Resumen priorizado que guía el diseño |
+| [Diagrama de contexto](https://claude.ai/chat/Diagrama-de-contexto) | Límites del sistema y actores externos |
+| [Casos de uso](https://claude.ai/chat/Casos-de-uso) | Qué hace el sistema |
+| [Atributos de calidad](https://claude.ai/chat/Atributos-de-calidad) | Escenarios SEI de 6 partes |
+| [Árbol de utilidad](https://claude.ai/chat/Arbol-de-utilidad) | Escenarios priorizados (importancia, dificultad) |
+| [Restricciones y concerns](https://claude.ai/chat/Restricciones-y-concerns) | Lo no negociable y las preocupaciones de diseño |
+| [Drivers arquitectónicos](https://claude.ai/chat/Drivers-arquitectonicos) | Resumen priorizado que guía el diseño |
 
 ### Iteraciones ADD
 
