@@ -13,17 +13,22 @@ El sistema Trotamundos es un panel de gestión de viajes en línea para permitir
 | Página | Qué contiene |
 |---|---|
 | [Diagrama de contexto](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/00-requirements/context-diagram.md) | Límites del sistema y actores externos |
-| [Casos de uso](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/00-requirements/functional-rqmts.md) | Qué hace el sistema |
+| [Requerimientos funcionales](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/00-requirements/functional-rqmts.md) | Qué hace el sistema |
 | [Atributos de calidad](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/00-requirements/quality-attribute-scenarios.md) | Escenarios SEI de 6 partes |
 | [Árbol de utilidad](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/00-requirements/utility-tree.md) | Escenarios priorizados (importancia, dificultad) |
-| [Restricciones y concerns](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/00-requirements/constraints-concerns.md) | Lo no negociable y las preocupaciones de diseño |
+| [Restricciones y concerns](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/00-requirements/constraints-concerns.md) | Lo que quita libertad al diseño y las preocupaciones de diseño |
 | [Drivers arquitectónicos](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/00-requirements/architectural-drivers.md) | Resumen priorizado que guía el diseño |
 
 ### Iteraciones ADD
 
-Todo el proceso está en una sola página: una explicación breve del método y los links a cada iteración.
+Todo el proceso está en una sola página: el método y los links a cada iteración (1 a 4), con su objetivo, su
+responsable y sus ADRs.
 
-- [Proceso ADD e iteraciones](https://github.com/TadeoBrun1/TPE_software/tree/main/trotamundos/docs/01-add)
+| Página | Qué contiene |
+|---|---|
+| [Proceso ADD e iteraciones](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/01-add/ADD.md) | Método, tabla de iteraciones y links a cada una |
+| [Plan de iteraciones](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/01-add/iteration-plan.md) | Qué drivers ataca cada iteración y los cambios al plan |
+| [Registro de impactos](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/docs/01-add/impact-log.md) | Decisiones de una iteración que afectan a otra |
 
 ### Documentación derivada de las iteraciones
 
@@ -35,6 +40,6 @@ Todo el proceso está en una sola página: una explicación breve del método y 
 
 ### Código y seguimiento
 
-- [Contratos (specs)](https://github.com/<usuario>/trotamundos/tree/main/trotamundos/specs): OpenAPI y AsyncAPI
-- [Prototipo](https://github.com/%3Cusuario%3E/trotamundos/tree/main/prototype)](https://github.com/<usuario>/trotamundos/tree/main/prototype)
-- [[Registro de trabajo del equipo](https://github.com/%3Cusuario%3E/trotamundos/blob/main/TEAM-LOG.md)](https://github.com/<usuario>/trotamundos/blob/main/TEAM-LOG.md)
+- [Contratos (specs)](https://github.com/TadeoBrun1/TPE_software/tree/main/trotamundos/specs): OpenAPI (API de itinerarios) y AsyncAPI (novedades, cambios confirmados y avisos del panel)
+- [Prototipo](https://github.com/TadeoBrun1/TPE_software/tree/main/trotamundos/prototype)
+- [Registro de trabajo del equipo](https://github.com/TadeoBrun1/TPE_software/blob/main/trotamundos/TEAM-LOG.md): qué hizo cada integrante y cuándo; ahí se sigue el avance del trabajo
